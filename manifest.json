@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "country": "PL",
+  "archive": "PL-picons.zip",
+  "sha256": "bae9bbbd5a9cbe25f206625667837b8bf0074f79dd75da118ce4ea9fb921a1f3",
+  "bytes": 1531066,
+  "index_schema": 2,
+  "image_size": [
+    220,
+    220
+  ],
+  "images": 370,
+  "matched_entries": 688,
+  "catalog_entries": 946,
+  "url": "https://github.com/tvmadprodev/musicbox-picons/releases/download/v1.0.0/PL-picons.zip"
+}
